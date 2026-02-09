@@ -1,0 +1,15 @@
+.item-details {
+  margin-top: 100px;
+}
+@media (max-width: 990px) {
+  .cart-image {
+    height: 230px;
+    width: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cart-image {
+    height: 220px;
+  }
+}
